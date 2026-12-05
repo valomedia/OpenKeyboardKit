@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/danielsaidi/EmojiKit.git",
       "state" : {
-        "revision" : "1d89bb51c4b9bb9c455644a9c413d19ed6364e7d",
-        "version" : "1.7.1"
+        "revision" : "1942584604266243e0b0a075f73419fbefa8ed38",
+        "version" : "1.7.4"
       }
     },
     {
