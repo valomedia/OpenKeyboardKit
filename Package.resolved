@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/danielsaidi/GestureButton.git",
       "state" : {
-        "revision" : "82d5a6acc8fd27aaabe1297a30060418be5cd450",
-        "version" : "0.5.0"
+        "revision" : "56462a168aaf54aa5bf86092cd376e36d65ffe29",
+        "version" : "0.6.1"
       }
     },
     {
